@@ -1,0 +1,18 @@
+[
+  {
+    "id": "w18-03",
+    "template": "match",
+    "size": "square",
+    "fields": {
+      "team_a": "NORTHSIDE",
+      "team_b": "HARBOUR",
+      "score_a": "6.5",
+      "score_b": "4.5",
+      "colour_a": "#1B2A4A",
+      "colour_b": "#7A1F2E",
+      "eyebrow": "DEMO CUP · SESSION 3 OF 3",
+      "status": "LIVE",
+      "line": "1 match closed out 3&2"
+    }
+  }
+]
