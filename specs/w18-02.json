@@ -1,0 +1,59 @@
+[
+  {
+    "id": "w18-02-1",
+    "template": "carousel",
+    "size": "portrait",
+    "fields": {
+      "eyebrow": "FORMATS, EXPLAINED",
+      "headline": "FOURSOMES.",
+      "body": "2 against 2, 1 ball a side, and 1 card between the pair. They alternate shots all the way round and hand in that card together.",
+      "page": "1 / 5"
+    }
+  },
+  {
+    "id": "w18-02-2",
+    "template": "carousel",
+    "size": "portrait",
+    "fields": {
+      "dark": true,
+      "eyebrow": "THE RULE",
+      "headline": "NOTHING IS\nFORGIVEN.",
+      "body": "Where fourballs count the better net score, so a player in the trees costs their side nothing, foursomes hand the next shot straight to their partner. One ball, one score, no second ball to fall back on.",
+      "page": "2 / 5"
+    }
+  },
+  {
+    "id": "w18-02-3",
+    "template": "carousel",
+    "size": "portrait",
+    "fields": {
+      "eyebrow": "THE HANDICAP",
+      "headline": "50% LOW,\n50% HIGH.",
+      "body": "One ball a side means one handicap a side. The app blends the pair at half the lower and half the higher, and a society that uses its own split changes both figures on the session.",
+      "page": "3 / 5"
+    }
+  },
+  {
+    "id": "w18-02-4",
+    "template": "carousel",
+    "size": "portrait",
+    "fields": {
+      "dark": true,
+      "eyebrow": "IN THE APP",
+      "headline": "ONE CARD,\nBOTH SIDES.",
+      "body": "One phone a side enters the pair's gross on each hole, both sides enter and corroborate it, and the session decides whether the hole is won on the net score or on Stableford points.",
+      "page": "4 / 5"
+    }
+  },
+  {
+    "id": "w18-02-5",
+    "template": "carousel",
+    "size": "portrait",
+    "fields": {
+      "eyebrow": "",
+      "headline": "YOUR CUP.\nLIVE.",
+      "body": "Free to build, pay to publish, free to play.",
+      "page": "5 / 5"
+    }
+  }
+]
